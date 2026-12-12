@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Zaskia ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<!-- PEMBUKA -->
+<section class="page active" id="opening">
+  <p>A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+  <h1>Happy Birthday</h1>
+
+  <!-- GANTI NAMA DI SINI -->
+  <h2>ZASKIA NADIN DINIA</h2>
+
+  <p>I made something special just for you ♡</p>
+
+  <button class="envelope" id="openEnvelope">
+    <span class="letter">💌<br>For You</span>
+    <span class="seal">♥</span>
+  </button>
+
+  <p>Ketuk amplop untuk membuka surat</p>
+</section>
+
+<!-- UCAPAN ULANG TAHUN -->
+<section class="page" id="birthday">
+  <h1>Happy Birthday, Zaskia! ♡</h1>
+
+  <div class="paper">
+    <!-- GANTI UCAPAN DI SINI -->
+    <p>Untuk Zaskia Nadin Dinia,</p>
+
+    <p>
+      Selamat ulang tahun, sayang.
+      Semoga hari-harimu selalu dipenuhi
+      kebahagiaan, kesehatan, dan hal-hal baik.
+    </p>
+
+    <p>
+      Semoga semua impianmu menjadi kenyataan.
+      Jangan pernah berhenti tersenyum.
+      Kamu pantas mendapatkan kebahagiaan.
+    </p>
+
+    <p>With all my love, ♡</p>
+  </div>
+
+  <button data-go="surprises">Lihat kejutanmu ♡</button>
+</section>
+
+<!-- MENU KEJUTAN -->
+<section class="page" id="surprises">
+  <h1>Choose Your Surprise</h1>
+
+  <div class="menu">
+    <button data-go="memories">📷 Our Memories</button>
+    <button data-go="music">🎵 Our Song</button>
+    <button data-go="loveletter">💌 Love Letter</button>
+    <button data-go="gift">🎁 Special Gift</button>
+  </div>
+</section>
+
+<!-- GALERI FOTO -->
+<section class="page" id="memories">
+  <h1>Our Memories ♡</h1>
+
+  <!-- GANTI FOTO DI FOLDER ASSETS -->
+  <div class="gallery">
+    <img src="assets/foto1.jpg" alt="Foto 1">
+    <img src="assets/foto2.jpg" alt="Foto 2">
+    <img src="assets/foto3.jpg" alt="Foto 3">
+    <img src="assets/foto4.jpg" alt="Foto 4">
+  </div>
+
+  <button data-go="surprises">BACK</button>
+</section>
+
+<!-- MUSIK -->
+<section class="page" id="music">
+  <h1>A Song For You ♡</h1>
+
+  <div class="vinyl" id="vinyl">♥</div>
+
+  <!-- GANTI FILE LAGU DI ASSETS -->
+  <audio id="song" src="assets/lagu.mp3"></audio>
+
+  <button id="musicToggle">▶ Play Music</button>
+  <button data-go="surprises">BACK</button>
+</section>
+
+<!-- SURAT CINTA -->
+<section class="page" id="loveletter">
+  <h1>Dear Zaskia ♡</h1>
+
+  <div class="paper">
+    <!-- GANTI SURAT CINTA DI SINI -->
+    <p>Dear Zaskia,</p>
+
+    <p>
+      Aku bersyukur bisa mengenalmu.
+      Terima kasih sudah menjadi bagian
+      indah dalam hidupku.
+    </p>
+
+    <p>
+      Semoga kamu selalu bahagia,
+      selalu kuat, dan selalu tersenyum.
+    </p>
+
+    <p>I love you ♡</p>
+  </div>
+
+  <button data-go="surprises">BACK</button>
+</section>
+
+<!-- HADIAH -->
+<section class="page" id="gift">
+  <h1>One More Surprise!</h1>
+
+  <button id="giftButton" class="gift">🎁</button>
+
+  <!-- GANTI PESAN HADIAH DI SINI -->
+  <p id="giftMessage">
+    Klik hadiah untuk membuka kejutan!
+  </p>
+
+  <button data-go="surprises">BACK</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
