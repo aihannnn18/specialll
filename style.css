@@ -1,0 +1,216 @@
+
+/* WARNA UTAMA WEBSITE */
+:root {
+  --pink: #f8dce8;
+  --rose: #bd6388;
+  --dark: #914363;
+  --white: #fffaf7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  color: #70485a;
+
+  background: linear-gradient(
+    135deg,
+    #fbe8ef,
+    #f2c9da,
+    #fae9ef
+  );
+}
+
+/* HALAMAN */
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 50px 20px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.page.active {
+  display: flex;
+  animation: fade .7s ease;
+}
+
+h1 {
+  color: #a64e75;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 45px;
+  font-style: italic;
+}
+
+/* AMPLOP */
+.envelope {
+  position: relative;
+  width: 250px;
+  height: 165px;
+  margin: 40px;
+  border: none;
+  background: #eebbd0;
+  cursor: pointer;
+  box-shadow: 0 12px 25px #a65b7944;
+}
+
+.letter {
+  position: absolute;
+  top: 10px;
+  left: 8%;
+  width: 84%;
+  height: 140px;
+  background: white;
+  display: grid;
+  place-items: center;
+  color: #a64e75;
+  font-size: 25px;
+  transition: .8s;
+}
+
+.seal {
+  position: absolute;
+  top: 65px;
+  left: calc(50% - 21px);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #b64f78;
+  color: white;
+  display: grid;
+  place-items: center;
+}
+
+.envelope.open .letter {
+  transform: translateY(-100px);
+}
+
+/* SURAT */
+.paper {
+  width: min(100%, 600px);
+  padding: 30px;
+  margin: 20px;
+  background: #fffaf7;
+  border: 1px solid #efc6d6;
+  border-radius: 10px;
+  line-height: 2;
+  box-shadow: 0 10px 25px #8b4b6522;
+}
+
+/* TOMBOL */
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button[data-go],
+#musicToggle {
+  padding: 12px 25px;
+  margin: 10px;
+  border: 1px solid #d99ab2;
+  border-radius: 30px;
+  background: #bd6388;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* MENU */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 450px;
+}
+
+.menu button {
+  padding: 30px 15px;
+  background: #fffaf7;
+  color: #914363;
+  border: 1px solid #efc6d6;
+  border-radius: 15px;
+}
+
+/* GALERI */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 550px;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1.1;
+  object-fit: cover;
+  padding: 8px;
+  background: white;
+  box-shadow: 0 5px 15px #70485a33;
+}
+
+/* MUSIK */
+.vinyl {
+  width: 200px;
+  height: 200px;
+  margin: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 35px;
+  color: #a64e75;
+
+  background: repeating-radial-gradient(
+    circle,
+    #17151a 0 3px,
+    #30262d 4px 6px
+  );
+}
+
+.vinyl.playing {
+  animation: spin 4s linear infinite;
+}
+
+/* HADIAH */
+.gift {
+  font-size: 100px;
+  border: none;
+  background: transparent;
+}
+
+/* ANIMASI */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TAMPILAN HP */
+@media (max-width: 500px) {
+  h1 {
+    font-size: 35px;
+  }
+
+  .paper {
+    padding: 20px;
+  }
+}
